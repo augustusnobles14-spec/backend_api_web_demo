@@ -1,0 +1,39 @@
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+.venv
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Coverage / reports
+.coverage*
+coverage.xml
+htmlcov/
+
+# Logs & local data
+*.log
+*.db
+*.sqlite3
+*.bak
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

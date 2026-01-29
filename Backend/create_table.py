@@ -10,14 +10,18 @@ CREATE TABLE IF NOT EXISTS movements(
 );
 """
 
+
 def create_tables():
     conn = get_connection()
-    cursor = conn.cursor()
-    cursor.execute(CREATE_MOVEMENTS_TABLE)
-    conn.commit()
-    cursor.close()
-    conn.close()
-    print("Table created")
-    
+    try:
+        cur = conn.cursor()
+        cur.execute(CREATE_MOVEMENTS_TABLE)
+        cur.close()
+        conn.commit()
+        print("Table Created")
+    finally:
+        conn.close()
+
+
 if __name__ == "__main__":
     create_tables()
