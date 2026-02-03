@@ -53,6 +53,6 @@ Relation to Frontend
 Running the Backend Locally
 
     pip install -r requirements.txt
-    uvicorn main:app --reload
+    python -m uvicorn main:app --reload
     Make sure to create a .env file based on .env.example before running the server.
 

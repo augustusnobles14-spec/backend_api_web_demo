@@ -21,7 +21,7 @@ def insert_movement(description: str, amount: float, movement_type: str):
         cur = conn.cursor()
         cur.execute("""
              INSERT INTO movements (description, amount, movement_type)
-             VALUES (%S, %S, %S)
+             VALUES (%s, %s, %s)
              RETURNING id, description, amount, movement_type, created_at;              
         """, (description, amount, movement_type))
         row = cur.fetchone()
